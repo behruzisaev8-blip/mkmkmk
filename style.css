@@ -1,0 +1,76 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#1e1e2f,#0f0f1a);
+  color:white;
+  transition:0.5s;
+}
+
+/* стекло */
+.container{
+  backdrop-filter: blur(20px);
+  background: rgba(255,255,255,0.05);
+  border-radius:20px;
+  padding:30px;
+  width:320px;
+  text-align:center;
+  box-shadow:0 0 40px rgba(0,0,0,0.5);
+}
+
+.search{
+  display:flex;
+  gap:5px;
+}
+
+input{
+  flex:1;
+  padding:10px;
+  border:none;
+  border-radius:10px;
+  background:rgba(255,255,255,0.1);
+  color:white;
+}
+
+button{
+  padding:10px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  background:#f0b35a;
+}
+
+.city-list span{
+  margin:5px;
+  cursor:pointer;
+  font-size:12px;
+  opacity:0.7;
+}
+
+.icon{
+  font-size:50px;
+  margin:10px 0;
+}
+
+.temp{
+  font-size:40px;
+}
+
+/* прогноз */
+.forecast{
+  display:flex;
+  justify-content:space-between;
+  margin-top:10px;
+}
+
+.day{
+  font-size:12px;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Weather App</h2>
+
+  <div class="search">
+    <input id="cityInput" placeholder="Введите город">
+    <button onclick="getWeather()">Find</button>
+  </div>
+
+  <div class="city-list">
+    <span onclick="quickCity('Tashkent')">Tashkent</span>
+    <span onclick="quickCity('Dubai')">Dubai</span>
+    <span onclick="quickCity('London')">London</span>
+  </div>
+
+  <h3 id="cityName"></h3>
+  <div id="icon" class="icon">☀️</div>
+  <div id="temp" class="temp"></div>
+  <p id="desc"></p>
+
+  <h4>Прогноз:</h4>
+  <div id="forecast" class="forecast"></div>
+</div>
+
+<script src="bbb.js"></script>
+</body>
+</html>
